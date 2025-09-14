@@ -1,0 +1,398 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+h1 {
+    font-family: 'Montserrat', sans-serif;    font-weight: 500;
+    font-size: 48px;
+}
+
+p {
+    font-size: 22px;
+    color: black;
+}
+
+.home-wrapper {
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient( rgba(0,0,0,0.5),  rgba(0,0,0,0.5)),url(../public/photo/keycaps/kc1/keycaps1.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+.home-content {
+    margin: 0 auto;
+    padding-top: 200px;
+    text-align: center;
+    color: white;
+}
+
+.home-content p{
+    color: white;
+}
+
+.ap-wrapper{
+    width: 100%;
+}
+
+.ap-content{
+    width: 80%;
+    margin: 0 auto;
+    padding: 100px;
+    text-align: center;
+}
+
+.categories {
+    padding-left: 30px;
+}
+
+.categories div {
+    display: inline-block;
+    background: #f2f2f2;
+    border-radius: 50px;
+    padding: 10px 20px;
+    margin-right: 15px;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: all 500ms ease;
+}
+
+.categories div:hover {
+    border-color: silver;
+    transform: scale(1.1);
+}
+
+.product {
+    display: flex;
+    width: 90%;
+    background-color: #f5f5f5;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: 20px auto;
+    padding: 50px;
+}
+
+.full-item {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 9000;
+    overflow: auto;
+}
+
+.full-item > div {
+    width: 600px;
+    position: relative;
+    margin: 10% auto;
+    padding: 40px 30px;
+    background: #fff;
+    border-radius: 9px;
+}
+
+.full-item > div img {
+    width: 100%;
+    height: 75%;
+    transition: transform 0.5s ease;
+}
+
+.full-item > div img:hover {
+    transform: scale(1.02);
+}
+
+.item {
+    width: 30%;
+    margin-bottom: 50px;
+    background: #f5f5f5;
+    padding-bottom: 20px;
+
+    overflow: hidden;
+    position: relative;
+}
+
+.item img{
+    width: 100%;
+    height: 75%;
+    border-radius: 10px 10px 0 0;
+    transition: transform 0.5s ease;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.item-text {
+    margin-left: 5px;
+}
+
+.item img:hover{
+    transform: scale(1.05);
+}
+
+.item-text p {
+   margin: 5px 0;
+}
+
+.item-text b {
+    font-size: 18px;
+}
+
+.Add-to-cart {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    background: #dc3d3d;
+    width: 35px;
+    height: 35px;
+    text-align: center;
+    line-height: 35px;
+    color: white;
+    border-radius: 50%;
+    cursor: pointer;
+    font-weight: 600;
+    z-index: 2;
+
+    transition: transform 0.5s ease;
+
+}
+
+.Add-to-cart:hover {
+    transform: scale(1.1);
+}
+
+.shop-cart {
+    width: 50px;
+    height: 50px;
+
+    position: fixed;
+    bottom: 50px;
+    right: 50px;
+    text-align: center;
+    z-index: 10000;
+
+    color: white;
+    background-color: #dc3d3d;
+    border: 1px #dc3d3d solid;
+    border-radius: 25px;
+
+    transition: transform 0.5s ease;
+}
+
+.shop-cart-icon {
+    font-size: 20px;
+    margin-top: 30%;
+}
+
+.shop-cart:hover {
+    transform: scale(1.07);
+}
+
+.shop-cart-area {
+    position: fixed;
+    background: linear-gradient( rgba(0,0,0,0.5),  rgba(0,0,0,0.5));
+    right: 0;
+    bottom: 0;
+    width: 400px;
+    height: 100%;
+
+    animation-duration: 0.7s;
+    animation-name: swap;
+    z-index: 7999;
+    overflow-y: scroll;
+
+    padding: 20px;
+    padding-top: 20px;
+}
+
+.animation-add-to-cart {
+    position: absolute;
+    right: 25px;
+    bottom: 20px;
+    width: 25px;
+    height: 25px;
+    border: 1px solid #000;
+    border-radius: 50%;
+    background-color: #dc3d3d;
+}
+
+.itemOrder {
+    width: 100%;
+    background-color: #fafafa;
+    float: left;
+    margin-top: 20px;
+}
+
+.itemOrder:first-child {
+    margin-top: 35px;
+}
+
+.itemOrder:last-child {
+    margin-bottom: 50px;
+}
+
+.itemOrder img{
+    width: 80px;
+    float: left;
+    margin-right: 20px;
+}
+
+.itemOrder h2{
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.itemOrder p{
+    color: #797979;
+    font-size: 16px;
+}
+
+.empty h2{
+    font-size: 20px;
+    margin-top: 30px;
+    color: white;
+}
+
+.deleteIcon {
+    color: #ca502c;
+    float: right;
+    position: relative;
+    top: -20px;
+    right: 10px;
+    transition: transform 0.5s ease;
+
+}
+
+.deleteIcon:hover {
+    color: #e42929;
+    transform: scale(1.5);
+}
+
+.sum {
+    float: left;
+    color: #fff;
+    font-size: 600;
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+.contact-wrapper {
+    width: 100%;
+    height: 500px;
+    margin-top: 50px;
+}
+
+.contact-content {
+    width: 60%;
+    height: 300px;
+
+    margin: 0 auto;
+    padding-top: 20px;
+    text-align: center;
+    color: #ffffff;
+
+    background: linear-gradient( rgba(44, 53, 91,0.7),  rgba(44, 53, 91, 0.7)),url(../public/photo/keycaps/kc3/key\ caps\ 3.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.contact {
+    justify-content: center;
+    align-items: center;
+
+    display: flex;
+
+    margin-top: 40px;
+    
+}
+
+.icon-social {
+    text-decoration: none;
+    display: flex;
+    align-items:center ;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    margin: 10px;
+    border: 1px solid white;
+    border-radius: 50%;
+    box-shadow: 0px 0px 5px white;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.icon-social span{
+    font-size: 25px;
+    color: #fff;
+    transition: all 0.3s ease;
+    z-index: 1;
+}
+
+.icon-social::after{
+    content: "";
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    transform: translate(0,50px);
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.whatsapp::after {
+    background-color: #04c140;
+}
+
+.instagram::after {
+    background-color: #7d1bff;
+}
+
+.icon-social:hover span{
+    color: #fff;
+}
+
+.icon-social:hover::after{
+    transform: translate(0);
+}
+
+footer{
+    width: 100%;
+    height: 200px;
+    background-color: #417295;
+
+    text-align: center;
+    padding-top: 50px;
+    color: white;
+}
+
+.flyproduct {
+    animation: fly 2s 1;
+    z-Index: 999;
+}
+
+@keyframes swap {
+    from {
+        right: -400px;
+    }
+
+    to {
+        right: 0;
+    }
+}
+
+@keyframes fly {
+    0%{
+        opacity: .50;
+    }
+    5% {
+    position: fixed;
+    }
+    100%{
+        
+        opacity: 1;
+        width: 0%;
+        height: 0;
+    }
+}
